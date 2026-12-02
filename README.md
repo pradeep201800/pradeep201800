@@ -4,11 +4,11 @@
 
 💡 Passionate About:
 
-🌐 Full-Stack Web Development
+    🌐 Full-Stack Web Development
 
-🎨 UI/UX Designing & Interactive Experiences
+    🎨 UI/UX Designing & Interactive Experiences
 
-📊 Data Analysis & Analytics
+    📊 Data Analysis & Analytics
 
 ⚡ Building Real-World Software Products
 
@@ -20,21 +20,21 @@
 
 🛠️ Tech Stack & Skills
 
-💻 Programming Languages
+  💻 Programming Languages
 
-🌐 Web Development
+  🌐 Web Development
 
 🧰 Tools & Software
 
-🔧 Version Control: Git & GitHub
+    🔧 Version Control: Git & GitHub
 
-🧩 UI Libraries: Shadcn UI & Radix UI
+    🧩 UI Libraries: Shadcn UI & Radix UI
 
-🎨 Design: UI/UX Designing & Graphic Design
+    🎨 Design: UI/UX Designing & Graphic Design
 
-⚙️ Editors & Build Tools: VS Code & Vite
+    ⚙️ Editors & Build Tools: VS Code & Vite
 
-📊 Analytics: Data Analytics Tools
+    📊 Analytics: Data Analytics Tools
 
 🚀 Featured Projects
 
@@ -66,12 +66,11 @@ An immersive graphic design and developer portfolio featuring interactive case s
 
   Instagram Creative  
 
-📧 Email: py909818@gmail.com
+ 📧 Email: py909818@gmail.com
 
-💼 LinkedIn: linkedin.com/in/pradeep-kumar-2007by
+💼 LinkedIn:  linkedin.com/in/pradeep-kumar-2007by
 
 🎨 Instagram (Creative): @pradeepkumar.creative
-
 📸 Instagram (Personal): @pradeepkumar_0618
 
 ✨ "Building scalable web products and intuitive designs that solve real-world problems." ✨
